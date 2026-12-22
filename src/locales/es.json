@@ -22,7 +22,7 @@
     "horas": "Horas totales"
   },
   "viajaSegura": {
-    "fileName": "01_care_mobility",
+    "fileName": "01_movilidad_de_cuidados",
     "ejecutar": "EJECUTAR ANÁLISIS",
     "cardDescription1": "Transformación de operaciones analógicas en la periferia alta del sur de la CDMX en un modelo de datos estructurado para la validación técnica de servicios de transporte.",
     "cardDescription2": "El análisis implementa flujos ETL y modelado GIS para correlacionar flujos de movilidad con nodos de equipamiento urbano relacionados con el cuidado, generando la evidencia necesaria para la toma de decisiones estratégicas.",
@@ -108,7 +108,7 @@
     }
   },
  "networkfracture": {
-    "fileName": "02_network_fracture",
+    "fileName": "02_fractura_de_redes",
     "ejecutar": "EJECUTAR ANÁLISIS",
     "title": "SIMULACIÓN DE DESASTRES EN KAMAKURA",
     "subtitle": "FRACTURA DE REDES",
@@ -187,7 +187,7 @@
     }
   },
   "digitaltwin": {
-    "fileName": "03_spatial_inference",
+    "fileName": "03_inferencia_espacial",
     "ejecutar": "VER MODELO",
     "subtitle": "INFERENCIA ESPACIAL",
     "title": "MODELADO MULTICRITERIO 2.5D EN CHONGQING",
